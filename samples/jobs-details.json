@@ -1,0 +1,65 @@
+{
+  "params": {
+    "job_key": "ad893a0771f93fff",
+    "country": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "country": "US",
+      "count": 1,
+      "jobs": [
+        {
+          "id": "ad893a0771f93fff",
+          "title": "Web Developer Lead",
+          "company": {
+            "name": "B&H Photo Video",
+            "employer_key": "8e6586b567d199b8",
+            "slug": "B&H-Photo-Video",
+            "logo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/a1c3b0723f272e15e27849c2b83d4e03",
+            "profile_url": "/cmp/B&H-Photo-Video"
+          },
+          "location": {
+            "city": "New York",
+            "state": "NY",
+            "country": "US",
+            "country_name": "United States",
+            "postal_code": "10001",
+            "formatted": "New York, NY 10001",
+            "latitude": 40.753807,
+            "longitude": -73.9958,
+            "is_remote": false
+          },
+          "salary": {
+            "min": 149640,
+            "max": 187050,
+            "currency": "USD",
+            "unit": "year",
+            "is_estimated": false
+          },
+          "job_types": [
+            "Full-time"
+          ],
+          "benefits": [
+            "health insurance",
+            "401(k)",
+            "employee discount"
+          ],
+          "attributes": [
+            "Jira",
+            "AJAX",
+            "Systems integration"
+          ],
+          "description_html": "At over 50 years old and counting, B&H has built a reputation as the trusted resource for photography and videography enthusiasts via its NYC SuperStore and its award-winning website. Long known as \"The Professional’s Source\", B&H is recogn…",
+          "description_text": "At over 50 years old and counting, B&H has built a reputation as the trusted resource for photography and videography enthusiasts via its NYC SuperStore and its award-winning website. Long known as \"The Professional’s Source\", B&H is recogn…",
+          "apply_url": "https://jobs.dayforcehcm.com/en-US/bav/CANDIDATEPORTAL/jobs/11362",
+          "date_published": "2026-08-17T05:00:00Z",
+          "date_on_indeed": "2026-08-18T00:51:15Z"
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "job_details"
+    }
+  }
+}

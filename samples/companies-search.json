@@ -1,0 +1,45 @@
+{
+  "params": {
+    "q": "Google",
+    "country": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "query": "Google",
+      "country": "US",
+      "count": 31,
+      "companies": [
+        {
+          "name": "Google",
+          "slug": "Google",
+          "url": "https://www.indeed.com/cmp/Google",
+          "logo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/64x64/d778456838f54580d43f7dd78b3b0d9c",
+          "rating": 4.3,
+          "review_count": 6294,
+          "sectors": [
+            "Internet & Web Services"
+          ],
+          "description": "Our mission is to organize the world’s information and make it universally accessible and useful."
+        },
+        {
+          "name": "Adecco Google",
+          "slug": "Adecco-Google-2",
+          "url": "https://www.indeed.com/cmp/Adecco-Google-2",
+          "rating": 3.6,
+          "review_count": 13
+        },
+        {
+          "name": "Google through TechFirefly",
+          "slug": "Google-Through-Techfirefly",
+          "url": "https://www.indeed.com/cmp/Google-Through-Techfirefly",
+          "rating": 4.5,
+          "review_count": 2
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "company_search"
+    }
+  }
+}

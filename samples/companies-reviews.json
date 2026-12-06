@@ -1,0 +1,110 @@
+{
+  "params": {
+    "company": "Google",
+    "country": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "company": "Google",
+      "country": "US",
+      "sort": "date",
+      "rating": {
+        "overall": 4.3,
+        "review_count": 6294
+      },
+      "page": 1,
+      "start": 0,
+      "per_page": 20,
+      "total": 6294,
+      "found": 4067,
+      "has_more": true,
+      "next_start": 20,
+      "topics": [
+        {
+          "id": "wlbalance",
+          "name": "Work-life balance",
+          "review_count": 1574,
+          "rating": 4.2
+        },
+        {
+          "id": "paybenefits",
+          "name": "Pay and benefits",
+          "review_count": 1069,
+          "rating": 4.1
+        },
+        {
+          "id": "jobsecadv",
+          "name": "Job security and advancement",
+          "review_count": 1743,
+          "rating": 3.7
+        }
+      ],
+      "highlights": {
+        "pros": [
+          "Ability to meet personal goals",
+          "Feeling of personal appreciation",
+          "Ability to learn new things"
+        ]
+      },
+      "reviews": [
+        {
+          "id": "5919f1128c54a56f",
+          "rating": 5,
+          "title": "Cool",
+          "text": "                                                                                                                                                      Working at Google offers a great opportunity to learn, develop new skills, and work alongs…",
+          "date": "2026-11-10",
+          "job_title": "",
+          "location": "",
+          "country": "US",
+          "current_employee": false,
+          "helpful_count": 0,
+          "unhelpful_count": 0,
+          "sub_ratings": {},
+          "url": "https://www.indeed.com/cmp/Google/reviews/cool?id=5919f1128c54a56f&uid=5afe660e5e73de1c1350054b6ce3f65f"
+        },
+        {
+          "id": "030f45b01dddd2d7",
+          "rating": 5,
+          "title": "Benefits / PTO the best in the industry ",
+          "text": "Beautiful office, free breakfast and lunch, great benefits and work life balance is great with hybrid work. \nGreat location to shopping mall and near the expressway.\n\n\n\n",
+          "pros": "Benefits, free lunch/breakfast, Pto",
+          "cons": "I lot of work group clicks",
+          "date": "2026-11-08",
+          "job_title": "Senior Financial Legal Data Analyst",
+          "location": "Southaven, MS",
+          "country": "US",
+          "current_employee": false,
+          "helpful_count": 0,
+          "unhelpful_count": 0,
+          "sub_ratings": {
+            "work_life_balance": 5,
+            "pay_and_benefits": 5,
+            "job_security_and_advancement": 5,
+            "management": 1,
+            "culture": 5
+          },
+          "url": "https://www.indeed.com/cmp/Google/reviews/benefits-pto-the-best-in-the-industry?id=030f45b01dddd2d7&uid=e37e11c53435d5fb1350054b6ce3f65f"
+        },
+        {
+          "id": "b038797dd70b6007",
+          "rating": 4,
+          "title": "Great place to work",
+          "text": "Learned a lot and enjoyed the process. The work was difficult, but the staff was always willing to help. Definitely a competitive work environment, which can be stressful.",
+          "date": "2026-11-05",
+          "job_title": "Intern",
+          "location": "",
+          "country": "US",
+          "current_employee": false,
+          "helpful_count": 0,
+          "unhelpful_count": 0,
+          "sub_ratings": {},
+          "url": "https://www.indeed.com/cmp/Google/reviews/great-place-to-work?id=b038797dd70b6007&uid=37a095f11ae2a9671350054b6ce3f65f"
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "company_reviews"
+    }
+  }
+}

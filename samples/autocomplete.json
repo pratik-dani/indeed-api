@@ -1,0 +1,29 @@
+{
+  "params": {
+    "q": "software",
+    "country": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "query": "software",
+      "type": "title",
+      "country": "US",
+      "count": 10,
+      "suggestions": [
+        {
+          "text": "software engineer"
+        },
+        {
+          "text": "software developer"
+        },
+        {
+          "text": "software"
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "autocomplete"
+    }
+  }
+}

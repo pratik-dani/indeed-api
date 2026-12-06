@@ -1,0 +1,147 @@
+{
+  "params": {
+    "company": "Google",
+    "country": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "country": "US",
+      "employer_key": "d5cd619626c9f6f7",
+      "count": 20,
+      "dropped_count": 0,
+      "jobs": [
+        {
+          "id": "749845b2ce03af7e",
+          "title": "Data Center Technician I",
+          "company": {
+            "name": "Google",
+            "employer_key": "d5cd619626c9f6f7",
+            "slug": "Google",
+            "logo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/d778456838f54580d43f7dd78b3b0d9c",
+            "profile_url": "/cmp/Google"
+          },
+          "location": {
+            "city": "Bridgeport",
+            "state": "CT",
+            "country": "US",
+            "country_name": "United States",
+            "formatted": "Bridgeport, CT",
+            "latitude": 41.16704,
+            "longitude": -73.20483,
+            "is_remote": false
+          },
+          "salary": {
+            "min": 73500,
+            "max": 100000,
+            "currency": "USD",
+            "unit": "year",
+            "is_estimated": false
+          },
+          "job_types": [
+            "Full-time"
+          ],
+          "attributes": [
+            "Data integrity assurance",
+            "Data center services",
+            "Network communication equipment reconfiguration"
+          ],
+          "description_html": "<div>This role is not eligible for U.S. immigration sponsorship. Candidates must be able to work 100% onsite.<h3 class=\"jobSectionHeader\"><b>\nMinimum qualifications:</b></h3><ul>\n<li>Experience with performing component-level repairs and tr…",
+          "description_text": "This role is not eligible for U.S. immigration sponsorship. Candidates must be able to work 100% onsite. Minimum qualifications: Experience with performing component-level repairs and troubleshooting on technical equipment. Ability to lift/…",
+          "apply_url": "https://careers.google.com/jobs/results/89657015277626054-data-center-technician-i/",
+          "date_published": "2026-11-11T06:00:00Z",
+          "date_on_indeed": "2026-11-11T14:18:56Z"
+        },
+        {
+          "id": "e1195da98a47b3a3",
+          "title": "Open Source Intelligence Specialist, Sentinel, Collection Management",
+          "company": {
+            "name": "Google",
+            "employer_key": "d5cd619626c9f6f7",
+            "slug": "Google",
+            "logo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/d778456838f54580d43f7dd78b3b0d9c",
+            "profile_url": "/cmp/Google"
+          },
+          "location": {
+            "city": "Boulder",
+            "state": "CO",
+            "country": "US",
+            "country_name": "United States",
+            "formatted": "Boulder, CO",
+            "latitude": 40.021362,
+            "longitude": -105.26077,
+            "is_remote": false
+          },
+          "salary": {
+            "min": 105000,
+            "max": 151000,
+            "currency": "USD",
+            "unit": "year",
+            "is_estimated": false
+          },
+          "job_types": [
+            "Full-time"
+          ],
+          "attributes": [
+            "Confidential information handling",
+            "5 years",
+            "Military"
+          ],
+          "description_html": "<div>The application window will be open until at least November 26, 2026. This opportunity will remain online based on business needs which may be before or after the specified date.<h3 class=\"jobSectionHeader\"><b>\nMinimum qualifications:<…",
+          "description_text": "The application window will be open until at least November 26, 2026. This opportunity will remain online based on business needs which may be before or after the specified date. Minimum qualifications: Bachelor's degree or equivalent pract…",
+          "apply_url": "https://careers.google.com/jobs/results/101714766593958598-open-source-intelligence-specialist/",
+          "date_published": "2026-11-12T06:00:00Z",
+          "date_on_indeed": "2026-11-12T08:18:44Z"
+        },
+        {
+          "id": "5f56b5898b6db6b8",
+          "title": "Data Center Technician II",
+          "company": {
+            "name": "Google",
+            "employer_key": "d5cd619626c9f6f7",
+            "slug": "Google",
+            "logo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/d778456838f54580d43f7dd78b3b0d9c",
+            "profile_url": "/cmp/Google"
+          },
+          "location": {
+            "city": "Stillwater",
+            "state": "OK",
+            "country": "US",
+            "country_name": "United States",
+            "formatted": "Stillwater, OK",
+            "latitude": 36.11561,
+            "longitude": -97.05837,
+            "is_remote": false
+          },
+          "salary": {
+            "min": 86000,
+            "max": 118000,
+            "currency": "USD",
+            "unit": "year",
+            "is_estimated": false
+          },
+          "job_types": [
+            "Full-time"
+          ],
+          "attributes": [
+            "Data integrity assurance",
+            "Data center services",
+            "Telecommunications network device configuration"
+          ],
+          "description_html": "<div>This role is not eligible for U.S. immigration sponsorship.<div></div><div><br>\nCandidates must be able to work 100% onsite.</div><h3 class=\"jobSectionHeader\"><b>\nMinimum qualifications:</b></h3><ul>\n<li>Experience with performing comp…",
+          "description_text": "This role is not eligible for U.S. immigration sponsorship. Candidates must be able to work 100% onsite. Minimum qualifications: Experience with performing component-level repairs and troubleshooting on technical equipment. Experience diagn…",
+          "apply_url": "https://careers.google.com/jobs/results/126398089672958662-data-center-technician-ii/",
+          "date_published": "2026-11-11T06:00:00Z",
+          "date_on_indeed": "2026-11-11T08:18:55Z"
+        }
+      ],
+      "pagination": {
+        "next_cursor": "ABQAAYEAFAAAAAAAAAAAAAAAAmdg53gALAEBAQgHR5GclKXlJKdYh3YDSiLEUdwfmciojluig5ebUu9fx2JsFN3lCc5GAAA=",
+        "has_more": true
+      }
+    },
+    "meta": {
+      "endpoint_family": "company_jobs"
+    }
+  }
+}

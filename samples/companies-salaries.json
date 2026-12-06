@@ -1,0 +1,129 @@
+{
+  "params": {
+    "company": "Google",
+    "country": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "company": "Google",
+      "country": "US",
+      "total": 20938,
+      "last_updated": "2026-11-07",
+      "categories": [
+        {
+          "name": "Management",
+          "salaries": [
+            {
+              "job_title": "Manager",
+              "median_text": "$175,509",
+              "median": 175509,
+              "currency": "USD",
+              "period": "yearly",
+              "report_count": 8,
+              "url": "https://www.indeed.com/cmp/Google/salaries/Manager"
+            },
+            {
+              "job_title": "Director",
+              "median_text": "$290,315",
+              "median": 290315,
+              "currency": "USD",
+              "period": "yearly",
+              "report_count": 28,
+              "url": "https://www.indeed.com/cmp/Google/salaries/Director"
+            },
+            {
+              "job_title": "Shift Leader",
+              "median_text": "$114,857",
+              "median": 114857,
+              "currency": "USD",
+              "period": "yearly",
+              "report_count": 6,
+              "url": "https://www.indeed.com/cmp/Google/salaries/Shift-Leader"
+            }
+          ]
+        },
+        {
+          "name": "Information Design & Documentation",
+          "salaries": [
+            {
+              "job_title": "User Experience Designer",
+              "median_text": "$144,164",
+              "median": 144164,
+              "currency": "USD",
+              "period": "yearly",
+              "report_count": 24,
+              "url": "https://www.indeed.com/cmp/Google/salaries/User-Experience-Designer"
+            },
+            {
+              "job_title": "User Experience Researcher",
+              "median_text": "$188,896",
+              "median": 188896,
+              "currency": "USD",
+              "period": "yearly",
+              "report_count": 12,
+              "url": "https://www.indeed.com/cmp/Google/salaries/User-Experience-Researcher"
+            },
+            {
+              "job_title": "Product Designer",
+              "median_text": "$217,348",
+              "median": 217348,
+              "currency": "USD",
+              "period": "yearly",
+              "report_count": 5
+            }
+          ]
+        },
+        {
+          "name": "Project Management",
+          "salaries": [
+            {
+              "job_title": "Program Manager",
+              "median_text": "$166,271",
+              "median": 166271,
+              "currency": "USD",
+              "period": "yearly",
+              "report_count": 45,
+              "url": "https://www.indeed.com/cmp/Google/salaries/Program-Manager"
+            },
+            {
+              "job_title": "Project Manager",
+              "median_text": "$114,560",
+              "median": 114560,
+              "currency": "USD",
+              "period": "yearly",
+              "report_count": 25,
+              "url": "https://www.indeed.com/cmp/Google/salaries/Project-Manager"
+            },
+            {
+              "job_title": "Senior Program Manager",
+              "median_text": "$183,316",
+              "median": 183316,
+              "currency": "USD",
+              "period": "yearly",
+              "report_count": 32,
+              "url": "https://www.indeed.com/cmp/Google/salaries/Senior-Program-Manager"
+            }
+          ]
+        }
+      ],
+      "job_categories": [
+        {
+          "slug": "accounting",
+          "name": "Accounting"
+        },
+        {
+          "slug": "admin",
+          "name": "Administrative Assistance"
+        },
+        {
+          "slug": "agriculture",
+          "name": "Agriculture & Forestry"
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "company_salaries"
+    }
+  }
+}

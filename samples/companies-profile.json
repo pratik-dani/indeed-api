@@ -1,0 +1,86 @@
+{
+  "params": {
+    "company": "Google",
+    "country": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "country": "US",
+      "partial": false,
+      "company": {
+        "name": "Google",
+        "employer_key": "d5cd619626c9f6f7",
+        "slug": "Google",
+        "url": "https://www.indeed.com/cmp/Google",
+        "logo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/d778456838f54580d43f7dd78b3b0d9c",
+        "website": "http://goo.gle/3ygdkgv",
+        "description": "Since our founding in 1998, Google has grown by leaps and bounds. Starting from two computer science students in a university dorm room, we now have thousands of employees and offices around the world. These Googlers build products that hel…",
+        "industry": "Internet & Web Services",
+        "sectors": [
+          "Internet & Web Services"
+        ],
+        "founded": 1998,
+        "headquarters": "Mountain View, CA",
+        "addresses": [
+          "Mountain View, CA"
+        ],
+        "size": "10,000+",
+        "revenue": "more than $10B (USD)",
+        "ceo": {
+          "name": "Sundar Pichai",
+          "photo": "https://d2q79iu7y748jz.cloudfront.net/s/_ceophoto/512x512/4f95345b61ede07f8146a8530a63bc78",
+          "approval_percent": 66
+        },
+        "social": {
+          "twitter": "https://twitter.com/Lifeatgoogle",
+          "facebook": "https://www.facebook.com/lifeatgoogle",
+          "instagram": "https://www.instagram.com/lifeatgoogle"
+        },
+        "rating": {
+          "overall": 4.3,
+          "review_count": 6294,
+          "happiness_score": 76,
+          "happiness_grade": "EXCELLENT",
+          "categories": [
+            {
+              "name": "Happiness",
+              "score": 81,
+              "grade": "EXCELLENT",
+              "description": "How enjoyable people find their day-to-day life at work"
+            },
+            {
+              "name": "Appreciation",
+              "score": 82,
+              "grade": "EXCELLENT",
+              "description": "How valued people feel by their coworkers"
+            },
+            {
+              "name": "Achievement",
+              "score": 82,
+              "grade": "EXCELLENT",
+              "description": "How accomplished people feel at work"
+            }
+          ]
+        },
+        "faq": [
+          {
+            "question": "Is Google hiring now?",
+            "answer": "Yes, Google has 3,385 open jobs. Before applying to Google, it’s a good idea to research the company, and read reviews from employees working there."
+          },
+          {
+            "question": "Who is the CEO of Google?",
+            "answer": "The CEO of Google is Sundar Pichai. Ratings from 2,077 employees, gives Sundar Pichai an approval rating of 66%."
+          },
+          {
+            "question": "How many employees does Google have?",
+            "answer": "Google has more than 10,000 employees."
+          }
+        ]
+      }
+    },
+    "meta": {
+      "endpoint_family": "company_profile"
+    }
+  }
+}

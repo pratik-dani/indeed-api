@@ -1,0 +1,119 @@
+{
+  "params": {
+    "title": "Software Engineer",
+    "location": "New York, NY",
+    "country": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "country": "US",
+      "estimate": {
+        "title": "Software Engineer",
+        "location": "New York, NY",
+        "currency": "USD",
+        "main_period": "yearly",
+        "main": {
+          "median": 175926.17,
+          "min": 103825.65,
+          "max": 298096.06,
+          "mean": 191469.45
+        },
+        "periods": {
+          "hourly": {
+            "median": 75.54,
+            "min": 44.58,
+            "max": 128,
+            "mean": 82.22
+          },
+          "daily": {
+            "median": 781.85,
+            "min": 461.42,
+            "max": 1324.79,
+            "mean": 850.93
+          },
+          "weekly": {
+            "median": 3218.86,
+            "min": 1899.66,
+            "max": 5454.16,
+            "mean": 3503.25
+          },
+          "monthly": {
+            "median": 12455.86,
+            "min": 7351.03,
+            "max": 21105.69,
+            "mean": 13556.35
+          },
+          "yearly": {
+            "median": 175926.17,
+            "min": 103825.65,
+            "max": 298096.06,
+            "mean": 191469.45
+          }
+        },
+        "sample_size": 1789,
+        "last_updated": "2026-11-07",
+        "top_paying_companies": [
+          {
+            "name": "Xebia IT Architects India Pvt. Ltd",
+            "employer_key": "c00ddf43acc8f3db",
+            "rating": 4.6,
+            "review_count": 41,
+            "url": "https://www.indeed.com/cmp/Xebia-IT-Architects-India-Pvt.-Ltd"
+          },
+          {
+            "name": "Selby Jennings",
+            "employer_key": "b852c87e858d379e",
+            "rating": 3,
+            "review_count": 10,
+            "url": "https://www.indeed.com/cmp/Selby-Jennings"
+          },
+          {
+            "name": "Entegee",
+            "employer_key": "2bab1353f3603ded",
+            "rating": 3.7,
+            "review_count": 108,
+            "url": "https://www.indeed.com/cmp/Entegee"
+          }
+        ],
+        "top_paid_cities": [
+          {
+            "location": "New York, NY",
+            "currency": "USD",
+            "yearly_median": 175926
+          },
+          {
+            "location": "Brooklyn, NY",
+            "currency": "USD",
+            "yearly_median": 153920
+          },
+          {
+            "location": "Owego, NY",
+            "currency": "USD",
+            "yearly_median": 141678
+          }
+        ],
+        "related_titles": [
+          {
+            "title": "Entry Level Software Engineer",
+            "period": "yearly",
+            "mean": 65870
+          },
+          {
+            "title": "Junior Software Engineer",
+            "period": "yearly",
+            "mean": 110236
+          },
+          {
+            "title": "Principal Software Engineer",
+            "period": "yearly",
+            "mean": 219987
+          }
+        ]
+      }
+    },
+    "meta": {
+      "endpoint_family": "salary_estimate"
+    }
+  }
+}
